@@ -4,6 +4,8 @@
 
 ## Unreleased
 
+- `Session replacement`: `/new` and successor settlement compare normalized Workspace CWDs, so Windows paths with a drive letter and backslashes no longer fail with a new-session error.
+
 ## 0.74.0: Interactive Question Outcomes
 
 - `Interactive questions`: Confirm and Choice accept an optional `abortNote` for requests withdrawn by the producer, for example after an answer in another interface. A neutral closure (ℹ️) is distinct from explicit user cancellation (⛔️). Thanks to @ethaizone for #442.
